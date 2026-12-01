@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado": "2026-11-27T22:24:59Z",
+  "generado": "2026-12-01T02:18:38Z",
   "us_sales_tax": {
     "fuente": "Kintsugi",
     "licencia": "CC BY 4.0",
@@ -900,7 +900,7 @@
           "VE": {
             "cobro_pct": 5.4,
             "cobro_fijo": 0.3,
-            "nota": "Pago comercial de un cliente en EE. UU.: 5,40 % + 0,30 USD. Conversi\u00f3n de PayPal: 3,5 %. PayPal no cobra el retiro al banco, si est\u00e1 disponible.",
+            "nota": "Pago comercial de un cliente en EE. UU.: 5,40 % + 0,30 USD. Conversi\u00f3n de PayPal: 3,5 %. PayPal no retira en bol\u00edvares: el retiro a banco es a bancos de EE. UU.",
             "url": "https://www.paypal.com/co/business/paypal-business-fees",
             "conversion_pct": 3.5,
             "retiro_fijo": 0.0
@@ -1011,6 +1011,9 @@
         "fuente": "payoneer.com/pricing (actualizada el 2026-01-01)",
         "url": "https://www.payoneer.com/pricing/",
         "por_pais": {
+          "VE": {
+            "nota": "Cobro: 1 % (m\u00ednimo 1 USD). No calculamos el retiro en bol\u00edvares: no est\u00e1 confirmado que Payoneer retire a un banco venezolano (puede que solo a bancos de EE. UU.); rev\u00edsalo en tu cuenta. El costo del retiro no est\u00e1 incluido."
+          },
           "US": {
             "cobro_pct": 0.0,
             "retiro_fijo": 1.5,
@@ -1057,7 +1060,15 @@
         "paises": null,
         "nota": "Cobro con Binance Pay sin comisi\u00f3n. Venta de USDT en la secci\u00f3n P2P tomando un anuncio, sin comisi\u00f3n (la zona Expr\u00e9s puede cobrar).",
         "fuente": "binance.com, Binance Pay y comisiones P2P",
-        "url": "https://www.binance.com/es/fee/p2pFeeRate"
+        "url": "https://www.binance.com/es/fee/p2pFeeRate",
+        "por_pais": {
+          "US": {
+            "retiro_pct": 0.02,
+            "nota": "En EE. UU. es Binance.US. Binance Pay es gratis, pero solo entre usuarios de Binance.US, en algunos estados y desde la app; permite recibir hasta 10.000 USD cada 24 horas. Se resta 0,02 % por vender en el mercado avanzado (\u00abConvert\u00bb cobra su costo en el precio). Retiro al banco: ACH gratis; wire 25 USD.",
+            "fuente": "binance.us, comisiones y preguntas frecuentes de Pay",
+            "url": "https://www.binance.us/fees"
+          }
+        }
       }
     ]
   }
