@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generado": "2026-12-08T02:08:31Z",
+  "generado": "2026-12-15T10:07:23Z",
   "us_sales_tax": {
     "fuente": "Kintsugi",
     "licencia": "CC BY 4.0",
     "url": "https://trykintsugi.com/data/us-state-sales-tax-rates.json",
-    "fecha_datos": "2026-11-01",
+    "fecha_datos": "2026-12-01",
     "estados": [
       {
         "code": "AL",
