@@ -1,73 +1,73 @@
 {
-  "timestamp": 1797377463.3944554,
-  "human_date": "2026-12-15 23:31:03",
+  "timestamp": 1797379263.8932433,
+  "human_date": "2026-12-16 00:01:03",
   "fecha_oficial": "2026-12-15",
-  "oficial_ts": 1797375628.2637036,
+  "oficial_ts": 1797379228.051098,
   "monedas": {
     "BRL": {
       "oficial": 5.762772,
-      "usdt_compra": 5.83,
-      "usdt_venta": 5.774,
-      "usdt_promedio_compra": 5.8564,
-      "usdt_promedio_venta": 5.7541,
+      "usdt_compra": 5.816,
+      "usdt_venta": 5.8,
+      "usdt_promedio_compra": 5.8454,
+      "usdt_promedio_venta": 5.759,
       "usdt_fuente": "bybit",
-      "usdt_timestamp": 1797377435.1218326
+      "usdt_timestamp": 1797379235.2648144
     },
     "COP": {
       "oficial": 3494.215747,
-      "usdt_compra": 3479.99,
-      "usdt_venta": 3482.0,
-      "usdt_promedio_compra": 3480.575,
-      "usdt_promedio_venta": 3474.823,
+      "usdt_compra": 3478.0,
+      "usdt_venta": 3485.0,
+      "usdt_promedio_compra": 3481.326,
+      "usdt_promedio_venta": 3474.971,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377439.492982
+      "usdt_timestamp": 1797379239.6423788
     },
     "PEN": {
       "oficial": 3.474705,
-      "usdt_compra": 3.465,
-      "usdt_venta": 3.457,
-      "usdt_promedio_compra": 3.4673,
-      "usdt_promedio_venta": 3.4541,
+      "usdt_compra": 3.463,
+      "usdt_venta": 3.455,
+      "usdt_promedio_compra": 3.4665,
+      "usdt_promedio_venta": 3.4534,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377443.8578773
+      "usdt_timestamp": 1797379244.0812786
     },
     "MXN": {
       "oficial": 19.856593,
       "usdt_compra": 19.92,
-      "usdt_venta": 19.93,
-      "usdt_promedio_compra": 19.94,
-      "usdt_promedio_venta": 19.897,
+      "usdt_venta": 19.94,
+      "usdt_promedio_compra": 19.955,
+      "usdt_promedio_venta": 19.908,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377448.2184904
+      "usdt_timestamp": 1797379248.4682548
     },
     "ARS": {
       "oficial": 1629.4082,
-      "usdt_compra": 1755.0,
-      "usdt_venta": 1752.9,
-      "usdt_promedio_compra": 1755.766,
-      "usdt_promedio_venta": 1752.448,
+      "usdt_compra": 1754.7,
+      "usdt_venta": 1752.8,
+      "usdt_promedio_compra": 1755.674,
+      "usdt_promedio_venta": 1752.223,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377452.5712168,
+      "usdt_timestamp": 1797379252.8808453,
       "blue_compra": 1685.0,
       "blue_venta": 1705.0
     },
     "CLP": {
       "oficial": 1023.126205,
-      "usdt_compra": 1026.99,
-      "usdt_venta": 1035.0,
-      "usdt_promedio_compra": 1027.234,
-      "usdt_promedio_venta": 1027.638,
+      "usdt_compra": 1026.76,
+      "usdt_venta": 1032.24,
+      "usdt_promedio_compra": 1027.072,
+      "usdt_promedio_venta": 1022.634,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377457.036943
+      "usdt_timestamp": 1797379257.4396498
     },
     "EUR": {
       "oficial": 0.929898,
       "usdt_compra": 0.928,
-      "usdt_venta": 0.995,
-      "usdt_promedio_compra": 0.9362,
-      "usdt_promedio_venta": 0.9571,
+      "usdt_venta": 0.987,
+      "usdt_promedio_compra": 0.9363,
+      "usdt_promedio_venta": 0.9502,
       "usdt_fuente": "binance",
-      "usdt_timestamp": 1797377461.3923173
+      "usdt_timestamp": 1797379261.8911383
     }
   }
 }
