@@ -2,10 +2,10 @@
   "dolar": 950.6469,
   "euro": 1014.42580052,
   "usdt": 1109.0,
-  "usdt_promedio_compra": 1137.868,
-  "usdt_promedio_venta": 1072.488,
-  "binance_directo_compra": 1101.69,
-  "binance_directo_venta": 1090.68,
+  "usdt_promedio_compra": 1128.035,
+  "usdt_promedio_venta": 1072.478,
+  "binance_directo_compra": 1101.74,
+  "binance_directo_venta": 1090.72,
   "binance_directo_activo": true,
   "binance_directo_deposito_min": 2000.0,
   "binance_directo_deposito_max": 4999999.0,
@@ -13,9 +13,9 @@
   "bybit_promedio_compra": 1110.357,
   "bybit_promedio_venta": 1093.843,
   "okx_usdt": 1090.0,
-  "okx_promedio_compra": 1075.514,
+  "okx_promedio_compra": 1075.53,
   "okx_promedio_venta": 1128.4,
   "fecha_bcv": "2026-12-30",
-  "timestamp": 1798612231.0604932,
-  "human_date": "2026-12-30 06:30:41"
+  "timestamp": 1798614029.7391694,
+  "human_date": "2026-12-30 07:00:40"
 }
