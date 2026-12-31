@@ -555,8 +555,8 @@
   {
     "date": "2026-12-31",
     "buy_rate": 1108.0,
-    "sell_rate": 1118.125,
-    "avg_buy_rate": 1105.089,
-    "avg_sell_rate": 1118.125
+    "sell_rate": 1118.09,
+    "avg_buy_rate": 1106.228,
+    "avg_sell_rate": 1118.09
   }
 ]
